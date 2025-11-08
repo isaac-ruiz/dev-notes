@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "profile": {
+    "name": "Isaac Ruiz",
+    "avatar": "https://avatars.githubusercontent.com/isaac-ruiz",
+    "contact": {
+      "github": "isaac-ruiz"
+    }
+  },
+  "fileList": {
+    "url": "https://isaac-ruiz.github.io/dev-notes/files.json",
+    "format": "json"
+  }
+}
